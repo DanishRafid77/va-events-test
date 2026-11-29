@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "event_id": "ev_merbok27",
+ "version": 1,
+ "published_at": "2026-11-29T20:00:00+08:00",
+ "event": {
+  "title": "Merbok Robotics Fair 2027",
+  "starts": "2027-02-20T10:00:00+08:00",
+  "ends": "2027-02-21T17:00:00+08:00",
+  "venue": "Dewan Utama Merbok",
+  "organiser": "Kelab Robotik Merbok (fictional)",
+  "description": "Fictional robotics fair for testing VA."
+ },
+ "schedule": [
+  {
+   "id": "r1",
+   "title": "Drone racing finals",
+   "starts": "2027-02-21T15:00:00+08:00",
+   "room": "Pentas Utama",
+   "speaker_ids": [],
+   "tags": [
+    "drones"
+   ]
+  }
+ ],
+ "speakers": [],
+ "booths": [
+  {
+   "id": "rb0",
+   "code": "R-01",
+   "name": "Tapir Motion"
+  },
+  {
+   "id": "rb1",
+   "code": "R-02",
+   "name": "Kancil Drones"
+  },
+  {
+   "id": "rb2",
+   "code": "R-03",
+   "name": "Serindit AI"
+  },
+  {
+   "id": "rb3",
+   "code": "R-04",
+   "name": "Murai Labs"
+  },
+  {
+   "id": "rb4",
+   "code": "R-05",
+   "name": "Rusa Robotics"
+  },
+  {
+   "id": "rb5",
+   "code": "R-06",
+   "name": "Enggang Vision"
+  },
+  {
+   "id": "rb6",
+   "code": "R-07",
+   "name": "Pelanduk Bots"
+  }
+ ],
+ "maps": [
+  {
+   "id": "pm1",
+   "title": "Pelan Dewan Utama",
+   "file": "pf1",
+   "page": 1,
+   "width": 842,
+   "height": 595
+  }
+ ],
+ "files": [
+  {
+   "id": "pf1",
+   "name": "pelan-dewan.pdf",
+   "mime": "application/pdf",
+   "size": 4727,
+   "sha256": "1880bcb0efcf888e8325f0b020705fceb9ca70339c78343773061231a76f6c95",
+   "url": "files/pelan-dewan.pdf"
+  }
+ ],
+ "announcements": []
+}

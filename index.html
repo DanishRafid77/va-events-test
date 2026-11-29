@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VA events (test)</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;color:#16202c}code{background:#eef1f5;padding:2px 6px;border-radius:4px}.note{background:#fff6dd;padding:12px 16px;border-radius:8px}</style></head>
+<body>
+<h1>VA events — test service</h1>
+<p class="note"><strong>Fictional test data.</strong> These events, companies' booths, speakers and documents are made up to test the VA app's "Add an event" feature. They are not real events.</p>
+<p>In VA: Capture → <em>Add an event</em> → enter a code. VA downloads the event's schedule, speakers, booths, floor plan and documents once and keeps them on the phone.</p>
+<h2>Test events</h2>
+<ul>
+<li><code>AIEXPO26</code> — AI Expo 2026, 10–11 Dec 2026 (version 1). Floor plan with booth positions and walkways from the organiser.</li>
+<li><code>MERBOK27</code> — Merbok Robotics Fair 2027, 20–21 Feb 2027. Floor plan as a PDF only: VA reads the plan itself.</li>
+</ul>
+<h2>How it works</h2>
+<p><code>codes/&lt;CODE&gt;.json</code> points to an event's <code>manifest.json</code>; the manifest lists every file with its size and SHA-256, which VA checks before saving anything. VA sends nothing but the code.</p>
+</body></html>

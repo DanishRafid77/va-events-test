@@ -1,0 +1,7 @@
+{
+ "event_id": "ev_merbok27",
+ "title": "Merbok Robotics Fair 2027",
+ "version": 1,
+ "visibility": "public",
+ "manifest": "events/ev_merbok27/manifest.json"
+}

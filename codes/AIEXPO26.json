@@ -1,0 +1,7 @@
+{
+ "event_id": "ev_aiexpo26",
+ "title": "AI Expo 2026",
+ "version": 1,
+ "visibility": "public",
+ "manifest": "events/ev_aiexpo26/manifest.json"
+}
