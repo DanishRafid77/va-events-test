@@ -25,14 +25,6 @@
    "version": 1,
    "venue": "Dewan Merbok"
   },
-  "MENTOR27": {
-   "event_id": "ev_5204411683",
-   "title": "Demo Day: Mentor Office Hours",
-   "starts": "2027-04-10",
-   "ends": null,
-   "version": 1,
-   "venue": "Gudang Kreatif, Room 2"
-  },
   "PGSW27": {
    "event_id": "ev_88f7b97a15",
    "title": "Penang Startup Weekend",
